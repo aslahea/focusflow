@@ -1,0 +1,19 @@
+{
+  "name": "focusflow-backend",
+  "version": "1.0.0",
+  "description": "FocusFlow task management backend microservice",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "dev:node": "node src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
